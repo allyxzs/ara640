@@ -1,0 +1,18 @@
+{
+  "regras": [
+    {"id": "r1", "nome": "Faturas do banco", "remetente_contem": "bancoexemplo.com.br",
+     "palavras": ["fatura", "boleto"], "pessoa": "Marina", "pasta": "Financeiro/Faturas", "prioridade": "media"},
+    {"id": "r2", "nome": "Suporte técnico", "assunto_contem": "erro",
+     "palavras": ["erro", "falha", "sistema"], "pessoa": "Rafael", "pasta": "Suporte/Chamados", "prioridade": "alta"},
+    {"id": "r3", "nome": "Contratos", "palavras": ["contrato", "assinatura"],
+     "pessoa": "Beatriz", "pasta": "Jurídico/Contratos", "prioridade": "media"}
+  ],
+  "emails": [
+    {"id": "e1", "remetente": "avisos@bancoexemplo.com.br", "assunto": "Sua fatura fechou",
+     "corpo": "Boleto em anexo.", "data": "2026-12-15"},
+    {"id": "e2", "remetente": "cliente@lojaexemplo.com", "assunto": "Erro no checkout",
+     "corpo": "O sistema mostra falha ao pagar.", "data": "2026-12-15"},
+    {"id": "e3", "remetente": "juridico@parceiroexemplo.com", "assunto": "Contrato para assinatura",
+     "corpo": "Segue o contrato revisado.", "data": "2026-12-15"}
+  ]
+}
